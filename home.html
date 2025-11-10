@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>St. Mary’s School Shantigiri - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f8;
+      color: #333;
+    }
+
+    /* --- Navbar --- */
+    header {
+      background: #a40000;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    nav ul li {
+      display: inline-block;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #fff;
+      color: #a40000;
+    }
+
+    /* --- Hero Section --- */
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-text h1 {
+      color: #004aad;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero-text p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+    .hero img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn {
+      background: #004aad;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00337a;
+    }
+
+    /* --- Vision & Mission Sections --- */
+    section {
+      padding: 40px 20px;
+      text-align: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #a40000;
+      font-size: 2em;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    /* --- Highlights --- */
+    .highlights {
+      background: #f9eaea;
+      border-top: 3px solid #a40000;
+      border-bottom: 3px solid #a40000;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .card h3 {
+      color: #a40000;
+      margin-bottom: 10px;
+    }
+
+    /* --- Footer --- */
+    footer {
+      background: #a40000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.95rem;
+      margin-top: 40px;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">St. Mary’s School Shantigiri</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact us.html">Contact</a></li>
+        <li><a href="gal.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>“Joyful Service”</h1>
+      <p>Shaping lives through faith, knowledge & service</p>
+      <a href="admissions.html" class="btn">Admissions 2025</a>
+      <img src="School Img.jpeg" alt="St. Mary’s School Shantigiri">
+    </div>
+  </section>
+
+  <!-- Vision -->
+  <section class="vision">
+    <h2>Our Vision</h2>
+    <p>Education is not just preparation for life but life itself. We aim at holistic development of every child – physical, mental, social, aesthetic, and spiritual.</p>
+  </section>
+
+  <!-- Mission -->
+  <section class="mission">
+    <h2>Our Mission</h2>
+    <p>We provide a stimulating curriculum, foster community spirit, nurture values, and prepare our students to become responsible citizens of tomorrow.</p>
+  </section>
+
+  <!-- Highlights -->
+  <section class="highlights">
+    <h2>Why Choose St. Mary’s?</h2>
+    <div class="cards">
+      <div class="card"><h3>Faith & Values</h3><p>Guided by the motto “Joyful Service.”</p></div>
+      <div class="card"><h3>Quality Learning</h3><p>Comprehensive CBSE curriculum & modern facilities.</p></div>
+      <div class="card"><h3>Holistic Growth</h3><p>Focus on academics, activities, and values together.</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 St. Mary’s School Shantigiri. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
